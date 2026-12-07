@@ -1,0 +1,8 @@
+{
+  "name": "rrhh-cv-evaluator-frontend",
+  "version": "1.0.0",
+  "description": "Vista modular desacoplada (HTML, CSS, JS, Bootstrap, jQuery) que consume exclusivamente la API JSON de RRHH.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

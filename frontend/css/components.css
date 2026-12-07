@@ -1,0 +1,94 @@
+.card-clean {
+  background-color: var(--rrhh-surface);
+  border: 1px solid var(--rrhh-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.pdf-dropzone {
+  border: 2px dashed #94a3b8;
+  border-radius: 0.75rem;
+  background-color: #f8fafc;
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.pdf-dropzone:hover,
+.pdf-dropzone.drag-over {
+  border-color: var(--rrhh-primary);
+  background-color: var(--rrhh-primary-soft);
+}
+
+.pdf-dropzone.has-file {
+  border-color: var(--rrhh-success);
+  background-color: #f0fdf4;
+}
+
+.verdict-banner {
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid transparent;
+}
+
+.verdict-banner.recommended {
+  background-color: var(--rrhh-success-bg);
+  border-color: #86efac;
+  color: var(--rrhh-success);
+}
+
+.verdict-banner.not-recommended {
+  background-color: var(--rrhh-danger-bg);
+  border-color: #fca5a5;
+  color: var(--rrhh-danger);
+}
+
+.kpi-card {
+  border: 1px solid var(--rrhh-border);
+  border-radius: 0.75rem;
+  background-color: var(--rrhh-surface);
+  padding: 1.15rem 1.25rem;
+  height: 100%;
+}
+
+.kpi-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.criterion-row {
+  background-color: #f8fafc;
+  border: 1px solid var(--rrhh-border);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.cv-preview-box {
+  max-height: 220px;
+  overflow-y: auto;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: Consolas, monospace;
+  font-size: 0.82rem;
+  padding: 0.85rem;
+  border-radius: 0.5rem;
+  white-space: pre-wrap;
+}
+
+.badge-role-admin {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.badge-role-assistant {
+  background-color: #e0f2fe;
+  color: #075985;
+  border: 1px solid #7dd3fc;
+}

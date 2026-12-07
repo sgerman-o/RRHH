@@ -1,0 +1,21 @@
+:root {
+  --rrhh-primary: #1d4ed8;
+  --rrhh-primary-dark: #1e3a8a;
+  --rrhh-primary-soft: #eff6ff;
+  --rrhh-bg: #f1f5f9;
+  --rrhh-surface: #ffffff;
+  --rrhh-border: #e2e8f0;
+  --rrhh-text: #0f172a;
+  --rrhh-muted: #64748b;
+  --rrhh-success: #15803d;
+  --rrhh-success-bg: #dcfce7;
+  --rrhh-danger: #b91c1c;
+  --rrhh-danger-bg: #fee2e2;
+  --rrhh-sidebar-width: 268px;
+}
+
+body {
+  background-color: var(--rrhh-bg);
+  color: var(--rrhh-text);
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+}
